@@ -1,3 +1,24 @@
+# Python
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Private working files (not for the public repo)
+brief_report.md
+notes.md
+notes.pdf
+contribution_statement.txt
+context.md
+report.md
+
+# Submission copies of the notebooks (code only, no outputs)
+notebooks_code_only/

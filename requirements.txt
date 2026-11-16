@@ -1,0 +1,7 @@
+# Phases 3, 4 and 7 use only the Python standard library.
+numpy          # Phases 2 and 5
+scipy          # Phase 2
+matplotlib     # Phases 2, 3 and 5
+pandas         # Phase 6 notebook
+scikit-learn   # Phase 6 notebook
+jupyter        # to open the notebooks

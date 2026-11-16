@@ -106,7 +106,7 @@ In this sample, a higher star rating does not mean fuller hotels. Investors shou
 
 ## 4. Interactive Tableau dashboard
 
-The dashboard is in `Phase 5_DOM304_Tourism_Dashboard.twbx`, on the dashboard tab `Phase 5_DASHBOARD`. It is built in Tableau from the same cleaned file, and the data is packaged inside the workbook, so it opens without the CSV. It is also published on Tableau Public: [Phase 5 DOM304 Tourism Dashboard](https://public.tableau.com/app/profile/soham.shah1897/viz/Phase5_DOM304_Tourism_Dashboard/Phase5_DASHBOARD). The same link is saved in `Phase 5 DASHBOARD_Tableau Public Link.txt`.
+The dashboard is in `dashboard/DOM304_Tourism_Dashboard.twbx`, on the dashboard tab `Phase 5_DASHBOARD`. It is built in Tableau from the same cleaned file, and the data is packaged inside the workbook, so it opens without the CSV. It is also published on Tableau Public: [Phase 5 DOM304 Tourism Dashboard](https://public.tableau.com/app/profile/soham.shah1897/viz/Phase5_DOM304_Tourism_Dashboard/Phase5_DASHBOARD). The same link is saved in `dashboard/tableau_public_link.txt`.
 
 To keep it uncluttered, the dashboard has five KPI cards, four filters and four views, with one or two views per business question:
 
@@ -143,5 +143,5 @@ python analysis/phase5_visualizations.py
 | `outputs/phase5/fig1_arrivals_by_country.png` … `fig8_occupancy_band_by_rating.png` | The eight report charts |
 | `outputs/phase5/chart_data_fig1.csv` … `chart_data_fig8.csv` | The numbers plotted in each chart, with record counts |
 | `outputs/phase5/kpi_summary.csv` | Headline KPIs with their Tableau formulas, used to check the dashboard |
-| `Phase 5_DOM304_Tourism_Dashboard.twbx` | Tableau packaged workbook with the dashboard (data included) |
-| `Phase 5 DASHBOARD_Tableau Public Link.txt` | Link to the published dashboard on Tableau Public |
+| `dashboard/DOM304_Tourism_Dashboard.twbx` | Tableau packaged workbook with the dashboard (data included) |
+| `dashboard/tableau_public_link.txt` | Link to the published dashboard on Tableau Public |

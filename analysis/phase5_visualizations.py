@@ -1,21 +1,3 @@
-"""Phase 5 - Data Visualization.
-
-Builds the eight report charts and the data behind each one from the Phase 3
-cleaned dataset. Every chart answers one Phase 1 business question.
-
-Inputs (never modified):
-  data/processed/tourism_cleaned.csv   - 500 records, 51 columns (Phase 3)
-
-Outputs, in outputs/phase5/:
-  fig1_arrivals_by_country.png ... fig8_occupancy_band_by_rating.png
-  chart_data_fig1.csv ... chart_data_fig8.csv  - the exact numbers plotted
-  kpi_summary.csv                             - headline KPIs (check values for Tableau)
-
-Uses only the standard library, numpy and matplotlib (no pandas), like the
-Phase 2-4 scripts. Run from any directory:
-    python analysis/phase5_visualizations.py
-"""
-
 from __future__ import annotations
 
 import csv
